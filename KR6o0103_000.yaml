@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6o0103/l/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大乘起信論疏
+  edition:
+    short: l
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/L/L141/L141n1600.xml
+    old_id: L141n1600
+hash: sha256:b6f3862513519aa4ef01492bfe0c6fe4bfccec4001659dc4e2e8675926f1930c

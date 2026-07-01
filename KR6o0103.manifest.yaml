@@ -1,0 +1,98 @@
+canonical_identifier: bkk:krp/KR6o0103/v1
+canonical_location: https://kanripo.org/bkk/KR6o0103/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 大乘起信論疏
+  identifiers:
+    alt_id:
+    - L141n1600
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/L/L141/L141n1600.xml
+    old_id: L141n1600
+  edition:
+    short: bkk
+editions:
+- short: 龍
+  label: 龍
+  source_xml_id: wit.orig
+- short: L
+assets:
+  parts:
+  - {seq: 0, filename: KR6o0103_000.yaml, hash: 'sha256:b6f3862513519aa4ef01492bfe0c6fe4bfccec4001659dc4e2e8675926f1930c'}
+  - {seq: 1, filename: KR6o0103_001.yaml, hash: 'sha256:b1ac6370c202a800b2d52b6a05a38475bcdfa9481ed43bbe2335b5ae625db396'}
+  - {seq: 2, filename: KR6o0103_002.yaml, hash: 'sha256:9f54802548e46de415491b1e6ff79543c598f1f3c1496dd682087a389f329063'}
+  - {seq: 3, filename: KR6o0103_003.yaml, hash: 'sha256:dae060f6025c3ca6e44e98ce3dadefe7b162496aa8bb3d97d5e63dc878228d10'}
+  - {seq: 4, filename: KR6o0103_004.yaml, hash: 'sha256:5b7db428be4b400f080c05bd461c61ab07cc816afa58d0f124383f13c31d9813'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6o0103_001.markers.yaml, hash: 'sha256:41e0d045b1f539fe1763fd30db7934d82a44f05fbe375369116bd89ff41e08d2'}
+  - {seq: 2, role: markers, filename: assets/KR6o0103_002.markers.yaml, hash: 'sha256:e08009f5e0ed7e7e3e0c054e94805c7f4061b7abef6ad9b1cba54a95c88fb288'}
+  - {seq: 3, role: markers, filename: assets/KR6o0103_003.markers.yaml, hash: 'sha256:47b58d7d57ce6a989e6513b2faa98c0ba8c28e2b33af91b4dac7f361cdf5bdfc'}
+  - {seq: 4, role: markers, filename: assets/KR6o0103_004.markers.yaml, hash: 'sha256:554875b041d96d308976b77c9f9dfe04aa6e7ebcf29971564950e3782657bde4'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6o0103_L_001-juan-start
+    span:
+    - body
+    - 0
+    - 12002
+  label: 大乘起信論䟽卷第一并序　　　　田二
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0103_L_001-mulu-1
+    span:
+    - body
+    - 25
+    - 25
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0103_L_001-mulu-2
+    span:
+    - body
+    - 354
+    - 354
+  label: 疏
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0103_L_002-juan-start
+    span:
+    - body
+    - 0
+    - 15551
+  label: 大乘起信論䟽卷第二　　　　　　田三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6o0103_L_003-juan-start
+    span:
+    - body
+    - 0
+    - 9636
+  label: 大乘起信論疏卷第三　　　　　　田四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6o0103_L_004-juan-start
+    span:
+    - body
+    - 0
+    - 9543
+  label: 大乘起信論䟽卷第四　　　　　　田五
+  type: juan
+  level: 1
+hash: sha256:bac3abf4e00916f1b5ca6168da4a28812c1414b838d5a7d3c6da91d625261903
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
