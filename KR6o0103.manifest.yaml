@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6o0103/v1
 canonical_location: https://kanripo.org/bkk/KR6o0103/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 大乘起信論疏
   identifiers:
@@ -22,16 +22,16 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6o0103_000.yaml, hash: 'sha256:b6f3862513519aa4ef01492bfe0c6fe4bfccec4001659dc4e2e8675926f1930c'}
-  - {seq: 1, filename: KR6o0103_001.yaml, hash: 'sha256:4dd900e96cd47b4b22d4bc9a34f485267400aef9858f1153aabd11b063184dee'}
-  - {seq: 2, filename: KR6o0103_002.yaml, hash: 'sha256:b3b8762f198eef0b7a3365bb7c7ff771be1258a0bbe64c052a3cda59f26ced8c'}
-  - {seq: 3, filename: KR6o0103_003.yaml, hash: 'sha256:4bdaa048f87563563da1e785a90ddb2a17bbf737f050b1b379e2ade3c9aa5af0'}
-  - {seq: 4, filename: KR6o0103_004.yaml, hash: 'sha256:3a26290819378cd96351a3c52f43f10397414b9f87a09cf0c5d1ba105c321225'}
+  - {seq: 1, filename: KR6o0103_001.yaml, hash: 'sha256:d3d2dc4d19aa1ba1fe3c8b80204746aa08ee8513f2cc001b9b75c77308a52893'}
+  - {seq: 2, filename: KR6o0103_002.yaml, hash: 'sha256:5ab43e746d93455736523c1a996d16b75ae6a80dece520d15fcf1c9bb8919946'}
+  - {seq: 3, filename: KR6o0103_003.yaml, hash: 'sha256:b5fe31198d9ecb70cde22749cd2140d60ac4930962e8805fc1c3eaec541fc5e3'}
+  - {seq: 4, filename: KR6o0103_004.yaml, hash: 'sha256:05eeb45cb66a1e4558020d63823a945e1f48e8bed1693c243ffa58b02e0bb69b'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6o0103_000.markers.yaml, hash: 'sha256:da2e74231971ba4ceb3a9e5a3c90ca96c654936b537cb8609ae86d08f923c404'}
-  - {seq: 1, role: markers, filename: assets/KR6o0103_001.markers.yaml, hash: 'sha256:fe78119935f59a16aa4ed4f5df0531071a4bcad8a3cd4c2d4e6959842bd0daee'}
-  - {seq: 2, role: markers, filename: assets/KR6o0103_002.markers.yaml, hash: 'sha256:dbe816e82162b4d8b43b08a8172a3b4d94eb15a446194730e68cabe0cdc182dc'}
-  - {seq: 3, role: markers, filename: assets/KR6o0103_003.markers.yaml, hash: 'sha256:552a3acc3fe15ed527ff4bf731c8f38a5025f0727bd5c79a52984e2c58c3b1a9'}
-  - {seq: 4, role: markers, filename: assets/KR6o0103_004.markers.yaml, hash: 'sha256:3fbf7e01a75e99f0d04ee71015fa9f3af63de55bf7e7f30522ba51f27677247e'}
+  - {seq: 1, role: markers, filename: assets/KR6o0103_001.markers.yaml, hash: 'sha256:d44521784335a21e0db1a839888904d9d281bd67e784896b87e2251a26edb8cc'}
+  - {seq: 2, role: markers, filename: assets/KR6o0103_002.markers.yaml, hash: 'sha256:e919f1edb90fdb69d01ddc618cf64954c4515b2de13bd4982446dbf1f39c903b'}
+  - {seq: 3, role: markers, filename: assets/KR6o0103_003.markers.yaml, hash: 'sha256:465d7bbfefa0d19caf01551c6f136e8d1fce373e144b3ff68896ec04615ba478'}
+  - {seq: 4, role: markers, filename: assets/KR6o0103_004.markers.yaml, hash: 'sha256:b277c74dc10bd3321d7a6130bc9b1606837f282332a6c8aad13657a29865c6b4'}
 table_of_contents:
 - ref:
     seq: 1
@@ -93,4 +93,7 @@ table_of_contents:
   label: 大乘起信論䟽卷第四　　　　　　田五
   type: juan
   level: 1
-hash: sha256:21b7e3914fc67f5d5b9ee6f50aaa890edef842198e3c6f1acd9fc1f7eef029f5
+hash: sha256:6b9241288301b74bb1a5cd135ddade5af7fb04510705d3890d34e64db7813b16
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
